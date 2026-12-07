@@ -7,8 +7,8 @@ export default function App() {
     <main className="page">
       <h1 className="title">{APP_NAME}</h1>
       <div className="grid">
-        {sites.map((site) => (
-          <Card key={site.name} site={site} />
+        {sites.map((site, i) => (
+          <Card key={site.name} site={site} index={i} total={sites.length} />
         ))}
       </div>
     </main>
