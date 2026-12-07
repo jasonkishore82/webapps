@@ -1,10 +1,10 @@
-// Each card gets its own hue; the gradient fades between soft, muted tones.
+// Each card gets its own pair of colors: a base hue blended into a contrasting one.
 const hueFor = (index, total) => Math.round((index / total) * 360);
 
 export default function Card({ site, index, total }) {
   const h = hueFor(index, total);
   const style = {
-    background: `linear-gradient(135deg, hsl(${h} 45% 62%) 0%, hsl(${(h + 25) % 360} 50% 72%) 55%, hsl(${(h + 45) % 360} 55% 82%) 100%)`,
+    background: `linear-gradient(135deg, hsl(${h} 55% 70%) 0%, hsl(${(h + 150) % 360} 55% 76%) 100%)`,
   };
   return (
     <a className="card" style={style} href={site.url} target="_blank" rel="noopener noreferrer">
