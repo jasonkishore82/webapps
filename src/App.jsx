@@ -10,7 +10,32 @@ const fromHash = () => {
   return validIds.has(id) ? id : "all";
 };
 
+const systemPrefersDark = () => window.matchMedia("(prefers-color-scheme: dark)").matches;
+const initialTheme = () => {
+  try {
+    const saved = localStorage.getItem("theme");
+    if (saved === "dark" || saved === "light") return saved;
+  } catch {
+    /* storage unavailable: fall through to the system setting */
+  }
+  return systemPrefersDark() ? "dark" : "light";
+};
+
 export default function App() {
+  const [theme, setTheme] = useState(initialTheme);
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
+  const toggleTheme = () => {
+    const next = theme === "dark" ? "light" : "dark";
+    setTheme(next);
+    try {
+      localStorage.setItem("theme", next);
+    } catch {
+      /* ignore */
+    }
+  };
+
   const [section, setSection] = useState(fromHash);
   const [active, setActive] = useState(null);
   const trigger = useRef(null);
@@ -42,7 +67,7 @@ export default function App() {
 
   return (
     <>
-      <TopNav sections={sections} counts={counts} active={section} onSelect={select} />
+      <TopNav sections={sections} counts={counts} active={section} onSelect={select} dark={theme === "dark"} onToggleTheme={toggleTheme} />
       <main className="page">
         <div className="grid">
           {visible.map((site) => (

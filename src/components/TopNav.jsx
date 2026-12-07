@@ -1,6 +1,7 @@
 import { APP_NAME } from "../config.js";
+import ThemeToggle from "./ThemeToggle.jsx";
 
-export default function TopNav({ sections, counts, active, onSelect }) {
+export default function TopNav({ sections, counts, active, onSelect, dark, onToggleTheme }) {
   const items = [{ id: "all", label: "All" }, ...sections];
   return (
     <header className="topnav">
@@ -25,6 +26,7 @@ export default function TopNav({ sections, counts, active, onSelect }) {
             ))}
           </ul>
         </nav>
+        <ThemeToggle dark={dark} onToggle={onToggleTheme} />
       </div>
     </header>
   );
