@@ -1,11 +1,13 @@
 // Your library of websites. Add one object per site.
 //   name         Title shown on the card and in the info popup
 //   url          Where the card and the "Go to website" button lead
+//   art          Key of the illustration in src/illustrations/index.js
 //   category     Short label shown in the popup
 //   description  What the site is and what you do there
 export const sites = [
   {
     name: "Designed to Scale",
+    art: "designedToScale",
     url: "https://designed-to-scale.vercel.app/#/request-lifecycle/1",
     category: "Learning",
     description:
@@ -13,6 +15,7 @@ export const sites = [
   },
   {
     name: "Gamma",
+    art: "gamma",
     url: "https://gamma.app",
     category: "Productivity",
     description:
@@ -20,6 +23,7 @@ export const sites = [
   },
   {
     name: "GeoFS",
+    art: "geofs",
     url: "https://geo-fs.com",
     category: "Flight simulator",
     description:
@@ -27,6 +31,7 @@ export const sites = [
   },
   {
     name: "Rally52",
+    art: "rally52",
     url: "https://rally52.com",
     category: "Racing game",
     description:
@@ -34,6 +39,7 @@ export const sites = [
   },
   {
     name: "Viper 11",
+    art: "viper11",
     url: "https://viperoneone.com",
     category: "Flight simulator",
     description:
@@ -41,6 +47,7 @@ export const sites = [
   },
   {
     name: "Mana",
+    art: "mana",
     url: "https://mana.gs",
     category: "Games",
     description:
@@ -48,6 +55,7 @@ export const sites = [
   },
   {
     name: "Storm",
+    art: "storm",
     url: "https://storm.game",
     category: "Combat game",
     description:
@@ -55,6 +63,7 @@ export const sites = [
   },
   {
     name: "PokeArena2D",
+    art: "pokearena2d",
     url: "https://pokearena2d.com",
     category: "Fan game",
     description:
@@ -62,6 +71,7 @@ export const sites = [
   },
   {
     name: "Dirtbound",
+    art: "dirtbound",
     url: "https://dirtbound.app",
     category: "Racing game",
     description:
@@ -69,6 +79,7 @@ export const sites = [
   },
   {
     name: "WKD",
+    art: "wkd",
     url: "https://wkd.gg",
     category: "Tools",
     description:
@@ -76,6 +87,7 @@ export const sites = [
   },
   {
     name: "LibreCorsa",
+    art: "librecorsa",
     url: "https://librecorsa.org",
     category: "Racing simulator",
     description:
@@ -83,6 +95,7 @@ export const sites = [
   },
   {
     name: "Wix3",
+    art: "wix3",
     url: "https://wix3.com",
     category: "Games",
     description:
@@ -90,6 +103,7 @@ export const sites = [
   },
   {
     name: "RoverKit",
+    art: "roverkit",
     url: "https://roverkit.vercel.app",
     category: "Electronics",
     description:
@@ -97,6 +111,7 @@ export const sites = [
   },
   {
     name: "LostGamer",
+    art: "lostgamer",
     url: "https://lostgamer.io",
     category: "Games",
     description:
@@ -104,6 +119,7 @@ export const sites = [
   },
   {
     name: "GeoPeaks",
+    art: "geopeaks",
     url: "https://play.geopeaks.com",
     category: "Sports game",
     description:

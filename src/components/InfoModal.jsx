@@ -1,8 +1,10 @@
 import { useEffect, useRef } from "react";
+import { illustrations } from "../illustrations/index.js";
 
 export default function InfoModal({ site, onClose }) {
   const closeRef = useRef(null);
   const dialogRef = useRef(null);
+  const Art = illustrations[site.art];
 
   useEffect(() => {
     closeRef.current?.focus();
@@ -55,6 +57,11 @@ export default function InfoModal({ site, onClose }) {
         >
           ×
         </button>
+        {Art && (
+          <div className="modal-art">
+            <Art slice />
+          </div>
+        )}
         {site.category && <span className="modal-tag">{site.category}</span>}
         <h2 id="modal-title">{site.name}</h2>
         <p className="modal-body">{site.description}</p>
