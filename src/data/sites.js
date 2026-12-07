@@ -1,13 +1,24 @@
+// Top-nav sections. `id` is what each site's `section` refers to (and the URL hash).
+export const sections = [
+  { id: "learn", label: "Learn & Build" },
+  { id: "tools", label: "Tools" },
+  { id: "flight", label: "Flight" },
+  { id: "racing", label: "Racing" },
+  { id: "games", label: "Games" },
+];
+
 // Your library of websites. Add one object per site.
 //   name         Title shown on the card and in the info popup
 //   url          Where the card and the "Go to website" button lead
 //   art          Key of the illustration in src/illustrations/index.js
+//   section      Which top-nav section it belongs to (see `sections` above)
 //   category     Short label shown in the popup
 //   description  What the site is and what you do there
 export const sites = [
   {
     name: "Designed to Scale",
     art: "designedToScale",
+    section: "learn",
     url: "https://designed-to-scale.vercel.app/#/request-lifecycle/1",
     category: "Learning",
     description:
@@ -16,6 +27,7 @@ export const sites = [
   {
     name: "Gamma",
     art: "gamma",
+    section: "tools",
     url: "https://gamma.app",
     category: "Productivity",
     description:
@@ -24,6 +36,7 @@ export const sites = [
   {
     name: "GeoFS",
     art: "geofs",
+    section: "flight",
     url: "https://geo-fs.com",
     category: "Flight simulator",
     description:
@@ -32,6 +45,7 @@ export const sites = [
   {
     name: "Rally52",
     art: "rally52",
+    section: "racing",
     url: "https://rally52.com",
     category: "Racing game",
     description:
@@ -40,6 +54,7 @@ export const sites = [
   {
     name: "Viper 11",
     art: "viper11",
+    section: "flight",
     url: "https://viperoneone.com",
     category: "Flight simulator",
     description:
@@ -48,6 +63,7 @@ export const sites = [
   {
     name: "Mana",
     art: "mana",
+    section: "games",
     url: "https://mana.gs",
     category: "Games",
     description:
@@ -56,6 +72,7 @@ export const sites = [
   {
     name: "Storm",
     art: "storm",
+    section: "flight",
     url: "https://storm.game",
     category: "Combat game",
     description:
@@ -64,6 +81,7 @@ export const sites = [
   {
     name: "PokeArena2D",
     art: "pokearena2d",
+    section: "games",
     url: "https://pokearena2d.com",
     category: "Fan game",
     description:
@@ -72,6 +90,7 @@ export const sites = [
   {
     name: "Dirtbound",
     art: "dirtbound",
+    section: "racing",
     url: "https://dirtbound.app",
     category: "Racing game",
     description:
@@ -80,6 +99,7 @@ export const sites = [
   {
     name: "WKD",
     art: "wkd",
+    section: "tools",
     url: "https://wkd.gg",
     category: "Tools",
     description:
@@ -88,6 +108,7 @@ export const sites = [
   {
     name: "LibreCorsa",
     art: "librecorsa",
+    section: "racing",
     url: "https://librecorsa.org",
     category: "Racing simulator",
     description:
@@ -96,6 +117,7 @@ export const sites = [
   {
     name: "Wix3",
     art: "wix3",
+    section: "games",
     url: "https://wix3.com",
     category: "Games",
     description:
@@ -104,6 +126,7 @@ export const sites = [
   {
     name: "RoverKit",
     art: "roverkit",
+    section: "learn",
     url: "https://roverkit.vercel.app",
     category: "Electronics",
     description:
@@ -112,6 +135,7 @@ export const sites = [
   {
     name: "LostGamer",
     art: "lostgamer",
+    section: "games",
     url: "https://lostgamer.io",
     category: "Games",
     description:
@@ -120,6 +144,7 @@ export const sites = [
   {
     name: "GeoPeaks",
     art: "geopeaks",
+    section: "games",
     url: "https://play.geopeaks.com",
     category: "Sports game",
     description:
