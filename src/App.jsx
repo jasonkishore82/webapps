@@ -38,18 +38,15 @@ export default function App() {
   const counts = { all: sites.length };
   sections.forEach((s) => (counts[s.id] = sites.filter((x) => x.section === s.id).length));
 
-  // Colours are tied to a card's place in the full list, so filtering never recolours them.
-  const visible = sites
-    .map((site, index) => ({ site, index }))
-    .filter(({ site }) => section === "all" || site.section === section);
+  const visible = sites.filter((site) => section === "all" || site.section === section);
 
   return (
     <>
       <TopNav sections={sections} counts={counts} active={section} onSelect={select} />
       <main className="page">
         <div className="grid">
-          {visible.map(({ site, index }) => (
-            <Card key={site.name} site={site} index={index} total={sites.length} onInfo={open} />
+          {visible.map((site) => (
+            <Card key={site.name} site={site} onInfo={open} />
           ))}
         </div>
       </main>
